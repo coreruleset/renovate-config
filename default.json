@@ -21,6 +21,5 @@
   "internalChecksFilter": "strict",
   "postUpdateOptions": [
     "gomodTidy"
-  ],
-  "prCreation": "not-pending"
+  ]
 }
